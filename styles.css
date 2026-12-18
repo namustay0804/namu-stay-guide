@@ -309,7 +309,7 @@ ul { margin: 0; padding: 0; list-style: none; }
   .transport-grid { grid-template-columns: 1fr; }
   .transport-card > p { min-height: 0; }
   .address-bar, .walking, .floorplan-card, .rules-grid, .rules-image-card { grid-template-columns: 1fr; }
-  .card-grid, .quick-index > div, .nearby-grid, .manual-images__grid, .manual-grid, .rules-top { grid-template-columns: repeat(2, 1fr); }
+  .card-grid, .quick-index > div, .nearby-grid, .manual-images__grid, .rules-top { grid-template-columns: repeat(2, 1fr); }  .manual-grid { grid-template-columns: repeat(2, minmax(0,1fr)); }
   .photo-grid { grid-template-columns: repeat(2, 1fr); }
   .photo:first-child { grid-column: span 2; grid-row: span 2; }
 }
@@ -378,11 +378,11 @@ ul { margin: 0; padding: 0; list-style: none; }
 
 /* 기기 사용 안내 */
 .manual-section { background: #fbfcfe; }
-.manual-grid { display:grid; grid-template-columns: repeat(5, 1fr); gap:10px; margin-top:40px; }
-.manual-card { border:1px solid var(--line); border-radius: var(--radius); background: var(--paper); padding:20px; min-height: 210px; }
+.manual-grid { display:grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap:12px; margin-top:40px; }
+.manual-card { border:1px solid var(--line); border-radius: var(--radius); background: var(--paper); padding:20px; min-width:0; }
 .manual-card span { color: var(--coral-deep); font-size:11px; font-weight:900; letter-spacing:.12em; }
-.manual-card h3 { margin:18px 0 10px; font-size:18px; line-height:1.35; }
-.manual-card p { color: var(--muted); font-size:13px; line-height:1.75; }
+.manual-card h3 { margin:18px 0 10px; font-size:18px; line-height:1.35; overflow-wrap:break-word; }
+.manual-card p { color: var(--muted); font-size:14px; line-height:1.75; overflow-wrap:break-word; word-break:keep-all; }
 .manual-images { margin-top:28px; }
 .manual-images__title { font-size:14px; font-weight:800; margin-bottom:12px; }
 .manual-images__grid { display:grid; grid-template-columns: repeat(4, 1fr); gap:10px; }

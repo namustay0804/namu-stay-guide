@@ -12,7 +12,7 @@ const state = {
 if (!LANGS.some(function (l) { return l.id === state.lang; })) state.lang = "ko";
 
 const ROUTES = [
-  { src: "assets/route-overview.png", label: { ko: "전체 경로", en: "Overview", "zh-CN": "全路线", "zh-TW": "全路線", ja: "全体ルート" } },
+  { src: "assets/route-overview.jpg", label: { ko: "전체 경로", en: "Overview", "zh-CN": "全路线", "zh-TW": "全路線", ja: "全体ルート" } },
   { src: "assets/route-1.jpg", label: { ko: "1단계", en: "Step 1", "zh-CN": "第 1 步", "zh-TW": "第 1 步", ja: "ステップ1" } },
   { src: "assets/route-2.jpg", label: { ko: "2단계", en: "Step 2", "zh-CN": "第 2 步", "zh-TW": "第 2 步", ja: "ステップ2" } },
   { src: "assets/route-3.jpg", label: { ko: "3단계", en: "Step 3", "zh-CN": "第 3 步", "zh-TW": "第 3 步", ja: "ステップ3" } },
@@ -29,11 +29,11 @@ const ESSENTIALS = [
   { id: "oliveyoung", name: "올리브영 안암점", query: "올리브영 안암점 성북" }
 ];
 const PHOTOS = [
-  "assets/stay-09.png", "assets/stay-10.png", "assets/stay-14.png", "assets/stay-12.png",
-  "assets/stay-01.png", "assets/stay-02.png", "assets/stay-03.png", "assets/stay-04.png",
-  "assets/stay-05.png", "assets/stay-06.png", "assets/stay-07.png", "assets/stay-08.png",
-  "assets/stay-11.png", "assets/stay-13.png", "assets/stay-15.png", "assets/stay-16.png",
-  "assets/stay-17.png", "assets/stay-18.png"
+  "assets/stay-09.jpg", "assets/stay-10.jpg", "assets/stay-14.jpg", "assets/stay-12.jpg",
+  "assets/stay-01.jpg", "assets/stay-02.jpg", "assets/stay-03.jpg", "assets/stay-04.jpg",
+  "assets/stay-05.jpg", "assets/stay-06.jpg", "assets/stay-07.jpg", "assets/stay-08.jpg",
+  "assets/stay-11.jpg", "assets/stay-13.jpg", "assets/stay-15.jpg", "assets/stay-16.jpg",
+  "assets/stay-17.jpg", "assets/stay-18.jpg"
 ];
 
 function esc(value) {
@@ -70,7 +70,7 @@ const SLOT_RENDERERS = {
   },
   "welcome.highlights": function () {
     return t().welcome.highlights.map(function (h, i) {
-      const img = i === 0 ? "assets/banner-bedrooms.png" : "assets/banner-cleaning.png";
+      const img = i === 0 ? "assets/banner-bedrooms.jpg" : "assets/banner-cleaning.jpg";
       return '<article><img src="' + img + '" alt="' + esc(t().gallery.title) + '" loading="lazy">' +
         '<div><span>' + esc(h[0]) + '</span><h3>' + esc(h[1]) + '</h3><p>' + esc(h[2]) + '</p></div></article>';
     }).join("");

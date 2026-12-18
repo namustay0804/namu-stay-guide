@@ -93,7 +93,7 @@ ul { margin: 0; padding: 0; list-style: none; }
 
 /* 히어로 */
 .hero { position: relative; min-height: 94svh; color: #fff; background: var(--navy); overflow: hidden; }
-.hero__bg { position: absolute; inset: 0; background: url("assets/hero-main.png") center / cover no-repeat; transform: scale(1.01); }
+.hero__bg { position: absolute; inset: 0; background: url("assets/hero-main.jpg") center / cover no-repeat; transform: scale(1.01); }
 .hero__shade {
   position: absolute; inset: 0;
   background: linear-gradient(90deg, rgba(16, 24, 48, .96) 0%, rgba(16, 24, 48, .82) 44%, rgba(16, 24, 48, .28) 78%, rgba(16, 24, 48, .12) 100%),

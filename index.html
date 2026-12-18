@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>나무스테이 NAMU STAY | 고려대역 2분 거리 서울 숙소 가이드</title>
+<meta name="description" content="고려대역에서 도보 2분, 고려대학교까지 도보 10분. 침실 2개와 주방·욕실을 갖춘 나무스테이의 공식 숙소 가이드. 한국어, 영어, 중국어(간체·번체), 일본어 지원.">
+<meta name="theme-color" content="#1b2440">
+<link rel="icon" href="assets/favicon.avif" type="image/avif">
+<link rel="preload" as="image" href="assets/hero-main.png">
+<link rel="stylesheet" href="styles.css">
+<script src="links.js" defer></script>
+<script src="content.js" defer></script>
+<script src="app.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#welcome">본문으로 건너뛰기</a>
+
+<header class="site-header" id="siteHeader">
+  <a class="site-logo" href="#top"><strong>NAMU STAY</strong><span>ANAM · SEOUL</span></a>
+    <nav class="site-nav" aria-label="Menu">
+    <a href="#welcome" data-slot="ui.navWelcome"></a>
+    <a href="#facilities" data-slot="ui.navFacilities"></a>
+    <a href="#arrival" data-slot="ui.navArrival"></a>
+    <a href="#food" data-slot="ui.navFood"></a>
+    <a href="#attractions" data-slot="ui.navAttractions"></a>
+    <a href="#manual" data-slot="ui.navManual"></a>
+    <a href="#rules" data-slot="ui.navRules"></a>
+    <a href="#practical" data-slot="ui.navPractical"></a>
+  </nav>
+  <div class="header-lang" id="headerLang" aria-label="Language"></div>
+</header>
+
+<main id="top">
+  <section class="hero" id="hero">
+    <div class="hero__bg" aria-hidden="true"></div>
+    <div class="hero__shade" aria-hidden="true"></div>
+    <div class="hero__inner">
+      <div class="brand"><span class="brand__line"></span><p>NAMU STAY</p><span>ANAM · SEOUL</span></div>
+      <div class="hero__body">
+        <p class="eyebrow" data-slot="hero.eyebrow"></p>
+        <h1 data-slot="hero.title"></h1>
+        <p class="hero__copy" data-slot="hero.copy"></p>
+        <div class="hero__actions"><a class="btn btn--primary" href="#welcome" data-slot="hero.cta"></a></div>
+        <div class="hero__maps" data-slot="hero.maps"></div>
+        <p class="hero__helper" data-slot="hero.helper"></p>
+</div>
+</div>
+  </section>
+
+  <section class="section welcome" id="welcome">
+    <div class="section__inner">
+      <div class="section__head">
+        <div class="section__title">
+          <p class="eyebrow eyebrow--dark" data-slot="welcome.eyebrow"></p>
+          <h2 data-slot="welcome.title"></h2>
+          <p class="lead" data-slot="welcome.body"></p>
+</div>
+        <div class="tabs" data-tabs="welcome" aria-label="Language"></div>
+</div>
+      <div class="feature-grid" data-slot="welcome.features"></div>
+      <div class="highlight-grid" data-slot="welcome.highlights"></div>
+      <p class="quote" data-slot="welcome.closing"></p>
+</div>
+  </section>
+
+  <section class="section language-section" id="languages">
+    <div class="section__inner">
+      <div class="section__title">
+        <p class="eyebrow eyebrow--dark" data-slot="languages.eyebrow"></p>
+        <h2 data-slot="languages.title"></h2>
+        <p class="lead" data-slot="languages.copy"></p>
+</div>
+      <div class="language-grid" id="languageGrid"></div>
+      <div class="stay-note"><div><p>NAMU STAY · ANAM</p><span data-slot="languages.note"></span></div></div>
+</div>
+  </section>
+
+  <section class="section section--dark facilities" id="facilities">
+    <div class="section__inner">
+      <div class="section__head">
+        <div class="section__title">
+          <p class="eyebrow" data-slot="facilities.eyebrow"></p>
+          <h2 data-slot="facilities.title"></h2>
+          <p class="lead" data-slot="facilities.copy"></p>
+</div>
+        <div class="tabs" data-tabs="facilities" aria-label="Language"></div>
+</div>
+      <div class="space-grid" data-slot="facilities.spaces"></div>
+      <div class="accordion accordion--dark" data-slot="facilities.groups"></div>
+      <p class="caution" data-slot="facilities.caution"></p>
+      <p class="section-note" data-slot="facilities.note"></p>
+</div>
+  </section>
+
+  <section class="section gallery-section" id="gallery">
+    <div class="section__inner">
+      <div class="section__head">
+        <div class="section__title">
+          <p class="eyebrow eyebrow--dark" data-slot="gallery.eyebrow"></p>
+          <h2 data-slot="gallery.title"></h2>
+          <p class="lead" data-slot="gallery.copy"></p>
+</div>
+        <p class="gallery__hint" data-slot="gallery.hint"></p>
+</div>
+      <figure class="floorplan-card">
+        <button type="button" class="photo floorplan-card__photo" data-photo="assets/floorplan.png" aria-label="Floor plan">
+          <img src="assets/floorplan.png" alt="" data-slot-alt="manual.floorplanAlt" loading="lazy">
+        </button>
+        <figcaption>
+          <p class="eyebrow eyebrow--dark" data-slot="manual.floorplanEyebrow"></p>
+          <h3 data-slot="manual.floorplanTitle"></h3>
+          <p data-slot="manual.floorplanCopy"></p>
+        </figcaption>
+      </figure>
+      <div class="photo-grid" id="photoGrid"></div>
+</div>
+  </section>
+
+  <section class="section arrival" id="arrival">
+    <div class="section__inner">
+      <div class="section__head">
+        <div class="section__title">
+          <p class="eyebrow eyebrow--dark" data-slot="arrival.eyebrow"></p>
+          <h2 data-slot="arrival.title"></h2>
+          <p class="lead" data-slot="arrival.copy"></p>
+</div>
+        <div class="tabs" data-tabs="arrival" aria-label="Language"></div>
+</div>
+      <div class="transport-grid" data-slot="arrival.cards"></div>
+      <div class="address-bar">
+        <div><p data-slot="arrival.addressLabel"></p><strong data-slot="arrival.addressKo"></strong><span data-slot="arrival.addressEn"></span></div>
+        <div data-slot="arrival.maps"></div>
+</div>
+      <div class="walking">
+        <div class="walking__copy">
+          <p class="eyebrow" data-slot="arrival.walking.eyebrow"></p>
+          <h3 data-slot="arrival.walking.title"></h3>
+          <p data-slot="arrival.walking.copy"></p>
+          <small data-slot="arrival.walking.small"></small>
+</div>
+        <div class="route-gallery">
+          <p class="route-gallery__title" data-slot="arrival.walking.mapTitle"></p>
+          <div class="route-gallery__stage"><img id="routeStage" src="assets/route-overview.png" alt="공항버스에서 숙소까지 도보 경로 지도"></div>
+          <div class="route-gallery__thumbs" id="routeThumbs"></div>
+</div>
+</div>
+</div>
+  </section>
+
+  <section class="section section--tint food" id="food">
+    <div class="section__inner">
+      <div class="section__head">
+        <div class="section__title">
+          <p class="eyebrow eyebrow--dark" data-slot="food.eyebrow"></p>
+          <h2 data-slot="food.title"></h2>
+          <p class="lead" data-slot="food.copy"></p>
+</div>
+        <div class="section-tools">
+          <div class="tabs" data-tabs="food" aria-label="Language"></div>
+          <span class="count-label" data-slot="food.count"></span>
+</div>
+</div>
+      <div class="quick-index" data-slot="food.index"></div>
+      <div class="card-grid" data-slot="food.cards"></div>
+</div>
+  </section>
+
+  <section class="section section--dark attractions" id="attractions">
+    <div class="section__inner">
+      <div class="section__head">
+        <div class="section__title">
+          <p class="eyebrow" data-slot="attractions.eyebrow"></p>
+          <h2 data-slot="attractions.title"></h2>
+          <p class="lead" data-slot="attractions.copy"></p>
+</div>
+        <div class="section-tools">
+          <div class="tabs" data-tabs="attractions" aria-label="Language"></div>
+          <span class="count-label" data-slot="attractions.count"></span>
+</div>
+</div>
+      <div class="quick-index quick-index--dark" data-slot="attractions.index"></div>
+      <div data-slot="attractions.groups"></div>
+      <p class="section-note" data-slot="attractions.note"></p>
+</div>
+  </section>
+
+  <section class="section manual-section" id="manual">
+    <div class="section__inner">
+      <div class="section__head">
+        <div class="section__title">
+          <p class="eyebrow eyebrow--dark" data-slot="manual.eyebrow"></p>
+          <h2 data-slot="manual.title"></h2>
+          <p class="lead" data-slot="manual.copy"></p>
+</div>
+        <div class="tabs" data-tabs="manual" aria-label="Language"></div>
+</div>
+      <div class="manual-grid" data-slot="manual.cards"></div>
+</div>
+</div>
+  </section>
+  <section class="section section--tint rules-section" id="rules">
+    <div class="section__inner">
+      <div class="section__head">
+        <div class="section__title">
+          <p class="eyebrow eyebrow--dark" data-slot="rules.eyebrow"></p>
+          <h2 data-slot="rules.title"></h2>
+          <p class="lead" data-slot="rules.copy"></p>
+</div>
+        <div class="tabs" data-tabs="rules" aria-label="Language"></div>
+</div>
+      <div class="rules-top">
+        <article class="rules-card rules-card--time"><p data-slot="rules.checkinLabel"></p><strong data-slot="rules.checkin"></strong></article>
+        <article class="rules-card rules-card--time"><p data-slot="rules.checkoutLabel"></p><strong data-slot="rules.checkout"></strong></article>
+        <article class="rules-card rules-card--wifi"><p data-slot="rules.wifiLabel"></p><strong data-slot="rules.wifi"></strong></article>
+</div>
+      <div class="rules-grid">
+        <article class="rules-panel">
+          <h3 data-slot="rules.rulesTitle"></h3>
+          <ul class="rule-list" data-slot="rules.rulesList"></ul>
+        </article>
+        <article class="rules-panel">
+          <h3 data-slot="rules.checkoutTitle"></h3>
+          <ol class="checkout-list" data-slot="rules.checkoutList"></ol>
+        </article>
+</div>
+      <div class="rules-image-card">
+        <div class="rules-image-card__copy">
+          <p class="rules-emergency"><span data-slot="rules.emergencyPolice"></span><span data-slot="rules.emergencyFire"></span></p>
+</div>
+</div>
+</div>
+  </section>
+
+  <section class="section practical" id="practical">
+    <div class="section__inner">
+      <div class="section__head">
+        <div class="section__title">
+          <p class="eyebrow eyebrow--dark" data-slot="practical.eyebrow"></p>
+          <h2 data-slot="practical.title"></h2>
+          <p class="lead" data-slot="practical.copy"></p>
+</div>
+        <div class="tabs" data-tabs="practical" aria-label="Language"></div>
+</div>
+      <div class="accordion" data-slot="practical.items"></div>
+</div>
+  </section>
+</main>
+
+<footer class="site-footer"><strong data-slot="footer.name"></strong><span data-slot="footer.copy"></span></footer>
+
+<div class="lightbox" id="lightbox" hidden>
+  <button class="lightbox__close" id="lightboxClose" type="button">✕ <span data-slot="ui.close"></span></button>
+  <img id="lightboxImage" src="assets/stay-12.png" alt="">
+</div>
+<script>
+  window.NAMU_INIT = function () {};
+</script>
+</body>
+</html>
